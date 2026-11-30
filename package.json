@@ -26,14 +26,14 @@
     "hexo-renderer-pug": "^3.0.0",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-butterfly": "^5.7.0",
+    "hexo-theme-butterfly": "^5.7.2",
     "hexo-util": "^4.0.0",
     "hexo-wordcount": "^6.0.1",
-    "katex": "^0.19.0",
+    "katex": "^0.19.1",
     "markdown-it-footnote": "^4.0.0",
-    "moment-timezone": "^0.6.5"
+    "moment-timezone": "^0.6.6"
   },
   "devDependencies": {
-    "prettier": "3.9.10"
+    "prettier": "3.10.1"
   }
 }
